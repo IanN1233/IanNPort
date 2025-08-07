@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ian M. Nicdao - Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet"/>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #f8f9fa; color: #212529; }
+    h1, h2, h3 { font-weight: 700; }
+
+    .hero {
+      background: url('images/background.jpg') center center/cover no-repeat;
+      padding: 5rem 1rem;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 4px solid white;
+    }
+
+    .scrolling-gallery {
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 1rem 0;
+    }
+    .scrolling-gallery::-webkit-scrollbar {
+      height: 8px;
+    }
+    .scrolling-gallery::-webkit-scrollbar-thumb {
+      background-color: #0d6efd;
+      border-radius: 4px;
+    }
+
+    .gallery-thumb {
+      display: inline-block;
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      margin-right: 16px;
+      border-radius: 10px;
+      transition: transform 0.4s ease;
+    }
+    .gallery-thumb:hover {
+      transform: scale(1.1);
+      z-index: 2;
+    }
+
+    .project-scroll {
+      display: flex;
+      overflow-x: auto;
+      gap: 1rem;
+      padding-bottom: 1rem;
+    }
+    .project-scroll img {
+      flex: 0 0 auto;
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.4s ease;
+    }
+    .project-scroll img:hover {
+      transform: scale(1.1);
+      z-index: 2;
+    }
+
+    .section {
+      padding: 4rem 0;
+    }
+    .section-border {
+      border-top: 3px solid #0d6efd;
+      padding-top: 2rem;
+      background: #ffffff;
+      border-radius: 10px;
+      margin-bottom: 3rem;
+    }
+
+    footer {
+      background-color: #ffffff;
+      border-top: 1px solid #ddd;
+    }
+
+    .text-white h2 {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container hero-content">
+    <img src="images/Logo.png" alt="Ian M. Nicdao" class="rounded-circle img-thumbnail mb-3 profile-pic"/>
+    <h1>Ian M. Nicdao</h1>
+    <p class="lead">Civil Engineer</p>
+    <p>📞 0976-153-7228 | 📧 <a href="mailto:nicdao.ianchristian@gmail.com" class="text-white text-decoration-underline">nicdao.ianchristian@gmail.com</a></p>
+    <p>📍 304 Malaya Street, Brgy. Bucanan, Magalang, Pampanga</p>
+    <a href="CV_Ian_Nicdao_2025.pdf.pdf" target="_blank" download class="btn btn-primary mt-3">
+      View / Download Resume
+    </a>
+  </div>
+</section>
+
+<div class="container">
+
+  <!-- Scrollable Project Gallery -->
+  <section id="projects" class="section bg-dark text-white">
+    <div class="text-center mb-4">
+      <h2>Project Gallery</h2>
+    </div>
+     <div class="d-flex justify-content-center gap-3 flex-wrap py-3" data-aos="fade-up">
+      <a href="#firestop"><img src="images/Firestop1.jpeg" class="gallery-thumb" alt="Firestop" /></a>
+      <a href="#2storey"><img src="images/2Storey.jpeg" class="gallery-thumb" alt="2Storey" /></a>
+      <a href="#bgt"><img src="images/bgtpre.jpeg" class="gallery-thumb" alt="BGT" /></a>
+    </div>
+  </section>
+
+  <!-- Firestop Section -->
+  <section id="firestop" class="section section-border" data-aos="fade-right">
+    <h3 class="text-center mb-4">Firestop Project</h3>
+    <div class="project-scroll">
+      <a href="images/Firestop2.jpeg" data-lightbox="firestop"><img src="images/Firestop2.jpeg" alt="Firestop2"></a>
+      <a href="images/Firestop4.jpeg" data-lightbox="firestop"><img src="images/Firestop4.jpeg" alt="Firestop4"></a>
+      <a href="images/Firestop3.jpeg" data-lightbox="firestop"><img src="images/Firestop3.jpeg" alt="Firestop3"></a>
+      <a href="images/Firestop1.jpeg" data-lightbox="firestop"><img src="images/Firestop1.jpeg" alt="Firestop1"></a>
+    </div>
+  </section>
+
+  <!-- 2Storey Section -->
+  <section id="2storey" class="section section-border" data-aos="fade-left">
+    <h3 class="text-center mb-4">2 Storey Project</h3>
+    <div class="project-scroll">
+      <a href="images/storeyRend.jpeg" data-lightbox="2storey"><img src="images/storeyRend.jpeg" alt="Storey1"></a>
+      <a href="images/2Storey.jpeg" data-lightbox="2storey"><img src="images/2Storey.jpeg" alt="Storey2"></a>
+      <a href="images/2storey2.jpeg" data-lightbox="2storey"><img src="images/2storey2.jpeg" alt="Storey3"></a>
+    </div>
+   
+  </section>
+
+  <!-- BGT Section -->
+  <section id="bgt" class="section section-border" data-aos="fade-up">
+    <h3 class="text-center mb-4">BGT Project</h3>
+    <div class="project-scroll">
+      <a href="images/bgtpre.jpeg" data-lightbox="bgt"><img src="images/bgtpre.jpeg" alt="BGTPRE"></a>
+      <a href="images/bgtpre1.jpeg" data-lightbox="bgt"><img src="images/bgtpre1.jpeg" alt="BGTPRE1"></a>
+      <a href="images/bgt1.jpeg" data-lightbox="bgt"><img src="images/bgt1.jpeg" alt="BGT1"></a>
+      <a href="images/bgt2.jpeg" data-lightbox="bgt"><img src="images/bgt2.jpeg" alt="BGT2"></a>
+      <a href="images/bgt3.jpeg" data-lightbox="bgt"><img src="images/bgt3.jpeg" alt="BGT2"></a>
+      <a href="images/bgt4.jpeg" data-lightbox="bgt"><img src="images/bgt4.jpeg" alt="BGT3"></a>
+      <a href="images/bgt5.jpeg" data-lightbox="bgt"><img src="images/bgt5.jpeg" alt="BGT4"></a>
+      <a href="images/bgt6.jpeg" data-lightbox="bgt"><img src="images/bgt6.jpeg" alt="BGT5"></a>
+      <a href="images/bgt7.jpeg" data-lightbox="bgt"><img src="images/bgt7.jpeg" alt="BGT6"></a>
+      <a href="images/bgt8.jpeg" data-lightbox="bgt"><img src="images/bgt8.jpeg" alt="BGT7"></a>
+      <a href="images/bgt9.jpeg" data-lightbox="bgt"><img src="images/bgt9.jpeg" alt="BGT8"></a>
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="section section-border" data-aos="fade-up">
+    <h3 class="text-center mb-4">Contact Me</h3>
+    <form class="row g-3" action="#" method="POST">
+      <div class="col-md-6">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" class="form-control" id="name" name="name" required />
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">Your Email</label>
+        <input type="email" class="form-control" id="email" name="email" required />
+      </div>
+      <div class="col-12">
+        <label for="message" class="form-label">Your Message</label>
+        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-primary px-5 mt-3">Send Message</button>
+      </div>
+    </form>
+  </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="text-center py-4 mt-5 bg-white border-top">
+  <p class="mb-0">© 2025 Ian M. Nicdao | Civil Engineer Portfolio</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script>
+  AOS.init({ once: true });
+
+  lightbox.option({
+    resizeDuration: 300,
+    wrapAround: true,
+    fadeDuration: 300,
+    imageFadeDuration: 300,
+    disableScrolling: true,
+    positionFromTop: 50
+  });
+
+  // ✅ Force background click to close Lightbox
+  document.addEventListener('click', function (e) {
+    const overlay = document.querySelector('.lightboxOverlay');
+    const container = document.querySelector('.lightbox');
+
+    // If Lightbox is open
+    if (overlay && overlay.style.display === 'block') {
+      const lightboxImg = container.querySelector('.lb-image');
+      if (
+        !e.target.closest('.lb-image') &&
+        !e.target.closest('.lb-data') &&
+        !e.target.closest('.lb-nav')
+      ) {
+        // Simulate close by clicking the close button
+        const closeBtn = document.querySelector('.lb-close');
+        if (closeBtn) closeBtn.click();
+      }
+    }
+  });
+</script>
+</body>
+</html>
